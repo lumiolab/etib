@@ -11,7 +11,6 @@ document.addEventListener("DOMContentLoaded", async () => {
             const result = await (async () => eval(code))();
             el.innerHTML = el.innerHTML.replace(match[0], result);
         } catch (err) {
-            el.innerHTML = "ERR: " + err;
         }
     }
 });
